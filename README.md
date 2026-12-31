@@ -19,7 +19,7 @@ I build Python and SQL data pipelines that turn CSV, JSON, and API inputs into v
 
 **Highlights:** All-or-nothing validation, idempotent writes, and SQLite support for local runs.
 
-**Stack:** ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Parquet](https://img.shields.io/badge/Parquet-5C3A8A?style=for-the-badge&logo=apacheparquet&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker_Compose-1261A0?style=for-the-badge&logo=docker&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A6EAF?style=for-the-badge&logo=pytest&logoColor=white)
+**Stack:** <img src="https://cdn.simpleicons.org/python" width="20" alt="Python"> <img src="https://cdn.simpleicons.org/postgresql" width="20" alt="PostgreSQL"> <img src="https://cdn.simpleicons.org/sqlite" width="20" alt="SQLite"> <img src="https://cdn.simpleicons.org/apacheparquet" width="20" alt="Apache Parquet"> <img src="https://cdn.simpleicons.org/docker" width="20" alt="Docker Compose"> <img src="https://cdn.simpleicons.org/pytest" width="20" alt="pytest">
 
 **Links:** [Repository](https://github.com/bvffer/project-1-user-batch-etl-cli) · [GitHub Actions tests](https://github.com/bvffer/project-1-user-batch-etl-cli/actions/workflows/tests.yml)
 
@@ -29,7 +29,7 @@ I build Python and SQL data pipelines that turn CSV, JSON, and API inputs into v
 
 **Highlights:** Four modular tasks, one five-minute retry for failed API extraction, and opt-in labelled sample data.
 
-**Stack:** ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-006BA6?style=for-the-badge&logo=apacheairflow&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker_Compose-1261A0?style=for-the-badge&logo=docker&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A6EAF?style=for-the-badge&logo=pytest&logoColor=white)
+**Stack:** <img src="https://cdn.simpleicons.org/python" width="20" alt="Python"> <img src="https://cdn.simpleicons.org/apacheairflow" width="20" alt="Apache Airflow"> <img src="https://cdn.simpleicons.org/docker" width="20" alt="Docker Compose"> <img src="https://cdn.simpleicons.org/pytest" width="20" alt="pytest">
 
 **Links:** [Repository](https://github.com/bvffer/Automated-Weather-Data-Pipeline-with-Apache-Airflow) · [GitHub Actions tests](https://github.com/bvffer/Automated-Weather-Data-Pipeline-with-Apache-Airflow/actions/workflows/tests.yml)
 
@@ -39,7 +39,7 @@ I build Python and SQL data pipelines that turn CSV, JSON, and API inputs into v
 
 **Highlights:** Project lead for architecture and ETL coordination on a five-person team; validates keys and business fields and routes invalid rows for review.
 
-**Stack:** ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-136F8A?style=for-the-badge) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A6EAF?style=for-the-badge&logo=pytest&logoColor=white)
+**Stack:** <img src="https://cdn.simpleicons.org/python" width="20" alt="Python"> SQL <img src="https://cdn.simpleicons.org/postgresql" width="20" alt="PostgreSQL"> <img src="https://cdn.simpleicons.org/pytest" width="20" alt="pytest">
 
 **Links:** [Team repository](https://github.com/ItcProjects-R4/CAI4_AIS5_S11_P2)
 
@@ -51,7 +51,7 @@ I build Python and SQL data pipelines that turn CSV, JSON, and API inputs into v
 
 **Highlights:** The 13-country track combines text-derived vehicle-name features with structured vehicle and listing attributes; a separate India-only model powers the interactive demo.
 
-**Stack:** ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-C25E00?style=for-the-badge&logo=scikitlearn&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-19783D?style=for-the-badge)
+**Stack:** <img src="https://cdn.simpleicons.org/python" width="20" alt="Python"> <img src="https://cdn.simpleicons.org/pandas" width="20" alt="pandas"> <img src="https://cdn.simpleicons.org/scikitlearn" width="20" alt="scikit-learn"> LightGBM
 
 **Links:** [Repository](https://github.com/bvffer/used-car-price-estimator) · [GitHub Actions tests](https://github.com/bvffer/used-car-price-estimator/actions/workflows/tests.yml) · [Live demo](https://huggingface.co/spaces/bvffer/used-car-price-estimator) · [Model card and results](https://huggingface.co/bvffer/used-car-price-estimator)
 
@@ -59,17 +59,17 @@ I build Python and SQL data pipelines that turn CSV, JSON, and API inputs into v
 
 ### Data engineering
 
-![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-136F8A?style=for-the-badge) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Parquet](https://img.shields.io/badge/Parquet-5C3A8A?style=for-the-badge&logo=apacheparquet&logoColor=white)
+<img src="https://cdn.simpleicons.org/python" width="20" alt="Python"> <img src="https://cdn.simpleicons.org/pandas" width="20" alt="pandas"> <img src="https://cdn.simpleicons.org/postgresql" width="20" alt="PostgreSQL"> <img src="https://cdn.simpleicons.org/sqlite" width="20" alt="SQLite"> <img src="https://cdn.simpleicons.org/apacheparquet" width="20" alt="Apache Parquet"> SQL
 
 Batch ETL, data validation, relational modeling (primary/foreign keys), staging and upserts, idempotent processing, and reconciliation.
 
 ### Orchestration and quality
 
-![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-006BA6?style=for-the-badge&logo=apacheairflow&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker_Compose-1261A0?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-C23B22?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1168BD?style=for-the-badge&logo=githubactions&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A6EAF?style=for-the-badge&logo=pytest&logoColor=white)
+<img src="https://cdn.simpleicons.org/apacheairflow" width="20" alt="Apache Airflow"> <img src="https://cdn.simpleicons.org/docker" width="20" alt="Docker"> <img src="https://cdn.simpleicons.org/linux" width="20" alt="Linux"> <img src="https://cdn.simpleicons.org/git" width="20" alt="Git"> <img src="https://cdn.simpleicons.org/githubactions" width="20" alt="GitHub Actions"> <img src="https://cdn.simpleicons.org/pytest" width="20" alt="pytest">
 
 ### Applied ML
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-C25E00?style=for-the-badge&logo=scikitlearn&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-19783D?style=for-the-badge)
+<img src="https://cdn.simpleicons.org/scikitlearn" width="20" alt="scikit-learn"> LightGBM
 
 TF-IDF text features and regression.
 
