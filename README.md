@@ -6,10 +6,10 @@
 B.Sc. in Artificial Intelligence, Egyptian Russian University · Expected July 2028
 
 <p align="center">
-  <a href="https://www.ali-hegazy.dev/">Portfolio</a> ·
-  <a href="https://www.ali-hegazy.dev/Ali_Hegazy_CV.pdf">CV</a> ·
-  <a href="https://www.linkedin.com/in/alihogz/">LinkedIn</a> ·
-  <a href="mailto:ali@ali-hegazy.dev">Email</a>
+  <a href="https://www.ali-hegazy.dev/"><img src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge" height="32" alt="Open portfolio"></a>&nbsp;
+  <a href="https://www.ali-hegazy.dev/Ali_Hegazy_CV.pdf"><img src="https://img.shields.io/badge/CV-334155?style=for-the-badge&amp;logo=adobeacrobatreader&amp;logoColor=22D3EE" height="32" alt="CV PDF"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/alihogz/"><img src="https://img.shields.io/badge/LinkedIn-334155?style=for-the-badge&amp;logo=linkedin&amp;logoColor=22D3EE" height="32" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:ali@ali-hegazy.dev"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge" height="32" alt="Email"></a>
 </p>
 
 I build Python and SQL pipelines that ingest CSV, JSON, and API data, validate it, and publish reusable datasets. My focus is reliable batch processing, data quality, PostgreSQL, and orchestration.
