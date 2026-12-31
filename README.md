@@ -13,39 +13,47 @@ I build Python and SQL data pipelines that turn CSV, JSON, and API inputs into v
 
 ## Data engineering projects
 
-### [User Batch ETL CLI](https://github.com/bvffer/project-1-user-batch-etl-cli)
+### User Batch ETL CLI
 
-A Python CLI that ingests CSV or JSON user records, validates the batch, and writes idempotently to PostgreSQL and Parquet. Invalid input fails the batch rather than silently loading partial data.
+**Overview:** Python CLI that ingests CSV or JSON user records and writes validated batches to PostgreSQL and Parquet.
 
-![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![Parquet](https://img.shields.io/badge/Parquet-5C3A8A?style=for-the-badge&logo=apacheparquet&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker_Compose-1261A0?style=for-the-badge&logo=docker&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A6EAF?style=for-the-badge&logo=pytest&logoColor=white)
+**Highlights:** All-or-nothing validation, idempotent writes, and SQLite support for local runs.
 
-**Evidence:** automated tests run in GitHub Actions.
+**Stack:** ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Parquet](https://img.shields.io/badge/Parquet-5C3A8A?style=for-the-badge&logo=apacheparquet&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker_Compose-1261A0?style=for-the-badge&logo=docker&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A6EAF?style=for-the-badge&logo=pytest&logoColor=white)
 
-### [Automated Weather Data Pipeline](https://github.com/bvffer/Automated-Weather-Data-Pipeline-with-Apache-Airflow)
+**Links:** [Repository](https://github.com/bvffer/project-1-user-batch-etl-cli) · [GitHub Actions tests](https://github.com/bvffer/project-1-user-batch-etl-cli/actions/workflows/tests.yml)
 
-A daily, four-task Airflow pipeline: extract weather data, clean it, analyze it, and produce a seven-day forecast. It runs with Docker Compose, retries a failed API extraction once, and keeps sample-data mode opt-in and labelled.
+### Automated Weather Data Pipeline
 
-![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-006BA6?style=for-the-badge&logo=apacheairflow&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker_Compose-1261A0?style=for-the-badge&logo=docker&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A6EAF?style=for-the-badge&logo=pytest&logoColor=white)
+**Overview:** Daily Airflow pipeline that extracts and analyzes weather data to produce a seven-day forecast.
 
-**Evidence:** automated tests run in GitHub Actions.
+**Highlights:** Four modular tasks, one five-minute retry for failed API extraction, and opt-in labelled sample data.
 
-### [CRM Customer Data ETL Pipeline](https://github.com/ItcProjects-R4/CAI4_AIS5_S11_P2)
+**Stack:** ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-006BA6?style=for-the-badge&logo=apacheairflow&logoColor=white) ![Docker Compose](https://img.shields.io/badge/Docker_Compose-1261A0?style=for-the-badge&logo=docker&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A6EAF?style=for-the-badge&logo=pytest&logoColor=white)
 
-Project lead for architecture and ETL coordination on a five-person team. The Python pipeline processes CRM CSV tables, checks keys and business fields, routes invalid rows for review, and loads clean records into PostgreSQL.
+**Links:** [Repository](https://github.com/bvffer/Automated-Weather-Data-Pipeline-with-Apache-Airflow) · [GitHub Actions tests](https://github.com/bvffer/Automated-Weather-Data-Pipeline-with-Apache-Airflow/actions/workflows/tests.yml)
 
-![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-136F8A?style=for-the-badge) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A6EAF?style=for-the-badge&logo=pytest&logoColor=white)
+### CRM Customer Data ETL Pipeline
 
-**Focus:** data validation, staging and upserts, batch traceability, and reconciliation.
+**Overview:** Python ETL pipeline that validates CRM CSV tables and loads clean records into PostgreSQL.
+
+**Highlights:** Project lead for architecture and ETL coordination on a five-person team; validates keys and business fields and routes invalid rows for review.
+
+**Stack:** ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-136F8A?style=for-the-badge) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A6EAF?style=for-the-badge&logo=pytest&logoColor=white)
+
+**Links:** [Team repository](https://github.com/ItcProjects-R4/CAI4_AIS5_S11_P2)
 
 ## Applied AI / ML
 
-### [Used Car Price Estimator](https://github.com/bvffer/used-car-price-estimator)
+### Used Car Price Estimator
 
-Built a multi-country used-car price modeling workflow using data from 13 markets. The 13-country track combines text-derived vehicle-name features with structured vehicle and listing attributes; a separate India-only model powers the interactive demo.
+**Overview:** Multi-country used-car price modeling workflow built from data covering 13 markets.
 
-[Live demo](https://huggingface.co/spaces/bvffer/used-car-price-estimator) · [Model card and results](https://huggingface.co/bvffer/used-car-price-estimator)
+**Highlights:** The 13-country track combines text-derived vehicle-name features with structured vehicle and listing attributes; a separate India-only model powers the interactive demo.
 
-![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-C25E00?style=for-the-badge&logo=scikitlearn&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-19783D?style=for-the-badge)
+**Stack:** ![Python](https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-C25E00?style=for-the-badge&logo=scikitlearn&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-19783D?style=for-the-badge)
+
+**Links:** [Repository](https://github.com/bvffer/used-car-price-estimator) · [GitHub Actions tests](https://github.com/bvffer/used-car-price-estimator/actions/workflows/tests.yml) · [Live demo](https://huggingface.co/spaces/bvffer/used-car-price-estimator) · [Model card and results](https://huggingface.co/bvffer/used-car-price-estimator)
 
 ## Skills
 
