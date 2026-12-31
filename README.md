@@ -16,35 +16,34 @@ I build Python and SQL pipelines that ingest CSV, JSON, and API data, validate i
 
 ## Featured data engineering projects
 
-### User Batch ETL CLI
+### [User Batch ETL CLI](https://github.com/bvffer/project-1-user-batch-etl-cli)
 
 Ingests CSV and JSON records into PostgreSQL and Parquet with all-or-nothing validation, idempotent writes, and SQLite support for local runs.
 
 **Stack:** Python · SQL · PostgreSQL · Parquet · SQLite · Docker Compose · pytest  
-**Links:** [Repository](https://github.com/bvffer/project-1-user-batch-etl-cli) · [Tests](https://github.com/bvffer/project-1-user-batch-etl-cli/actions/workflows/tests.yml)
+**Links:** [Tests](https://github.com/bvffer/project-1-user-batch-etl-cli/actions/workflows/tests.yml)
 
-### Automated Weather Data Pipeline
+### [Automated Weather Data Pipeline](https://github.com/bvffer/Automated-Weather-Data-Pipeline-with-Apache-Airflow)
 
 Runs a daily, four-task Airflow pipeline that collects weather data and produces a seven-day forecast. Failed API extraction gets one retry after five minutes; labelled sample data is opt-in.
 
 **Stack:** Python · Apache Airflow · Docker Compose · pytest  
-**Links:** [Repository](https://github.com/bvffer/Automated-Weather-Data-Pipeline-with-Apache-Airflow) · [Tests](https://github.com/bvffer/Automated-Weather-Data-Pipeline-with-Apache-Airflow/actions/workflows/tests.yml)
+**Links:** [Tests](https://github.com/bvffer/Automated-Weather-Data-Pipeline-with-Apache-Airflow/actions/workflows/tests.yml)
 
-### CRM Customer Data ETL Pipeline
+### [CRM Customer Data ETL Pipeline](https://github.com/ItcProjects-R4/CAI4_AIS5_S11_P2)
 
 Validates CRM CSV tables and loads clean records into PostgreSQL. Led architecture and ETL coordination on a five-person team; checks keys and business fields and routes invalid rows for review.
 
 **Stack:** Python · SQL · PostgreSQL · pytest  
-**Links:** [Team repository](https://github.com/ItcProjects-R4/CAI4_AIS5_S11_P2)
 
 ## Applied ML
 
-### Used Car Price Estimator
+### [Used Car Price Estimator](https://github.com/bvffer/used-car-price-estimator)
 
 Cleans 30 datasets from 13 countries into one table, compares 22 models, and powers an interactive India-only model demo.
 
 **Stack:** Python · pandas · scikit-learn · LightGBM  
-**Links:** [Repository](https://github.com/bvffer/used-car-price-estimator) · [Tests](https://github.com/bvffer/used-car-price-estimator/actions/workflows/tests.yml) · [Live demo](https://huggingface.co/spaces/bvffer/used-car-price-estimator) · [Model card and results](https://huggingface.co/bvffer/used-car-price-estimator)
+**Links:** [Tests](https://github.com/bvffer/used-car-price-estimator/actions/workflows/tests.yml) · [Live demo](https://huggingface.co/spaces/bvffer/used-car-price-estimator) · [Model card and results](https://huggingface.co/bvffer/used-car-price-estimator)
 
 ## Skills
 
