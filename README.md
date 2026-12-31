@@ -2,78 +2,56 @@
   <img src="assets/banner.svg" width="100%" alt="Ali Hegazy — data engineering">
 </p>
 
-# Ali Hegazy
+**Data engineering intern candidate** · Cairo, Egypt · Open to remote roles  
+B.Sc. in Artificial Intelligence, Egyptian Russian University · Expected July 2028
 
-**Data Engineering Intern Candidate** · Cairo, Egypt · Open to remote roles<br>
-B.Sc. Artificial Intelligence, Egyptian Russian University · Expected July 2028
+<p align="center">
+  <a href="https://www.ali-hegazy.dev/">Portfolio</a> ·
+  <a href="https://www.ali-hegazy.dev/Ali_Hegazy_CV.pdf">CV</a> ·
+  <a href="https://www.linkedin.com/in/alihogz/">LinkedIn</a> ·
+  <a href="mailto:ali@ali-hegazy.dev">Email</a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge)](https://www.ali-hegazy.dev/) [![CV_PDF](https://img.shields.io/badge/CV_PDF-0E7490?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://www.ali-hegazy.dev/Ali_Hegazy_CV.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alihogz/) [![Email](https://img.shields.io/badge/Email-B42318?style=for-the-badge)](mailto:ali@ali-hegazy.dev) [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bvffer)
+I build Python and SQL pipelines that ingest CSV, JSON, and API data, validate it, and publish reusable datasets. I’m especially interested in reliable batch processing, data quality, PostgreSQL, and orchestration.
 
-I build Python and SQL data pipelines that turn CSV, JSON, and API inputs into validated, reusable data. My project work focuses on reliable batch processing, PostgreSQL, orchestration, testing, and making data-quality failures visible. I’m also building applied machine-learning projects on top of real-world datasets.
-
-## Data engineering projects
+## Featured data engineering projects
 
 ### User Batch ETL CLI
 
-**Overview:** Python CLI that ingests CSV or JSON user records and writes validated batches to PostgreSQL and Parquet.
+Ingests CSV and JSON records into PostgreSQL and Parquet with all-or-nothing validation, idempotent writes, and SQLite support for local runs.
 
-**Highlights:** All-or-nothing validation, idempotent writes, and SQLite support for local runs.
-
-**Stack:** <img src="https://cdn.simpleicons.org/python" width="20" alt="Python"> <img src="https://cdn.simpleicons.org/postgresql" width="20" alt="PostgreSQL"> <img src="https://cdn.simpleicons.org/sqlite" width="20" alt="SQLite"> <img src="https://cdn.simpleicons.org/apacheparquet" width="20" alt="Apache Parquet"> <img src="https://cdn.simpleicons.org/docker" width="20" alt="Docker Compose"> <img src="https://cdn.simpleicons.org/pytest" width="20" alt="pytest">
-
-**Links:** [Repository](https://github.com/bvffer/project-1-user-batch-etl-cli) · [GitHub Actions tests](https://github.com/bvffer/project-1-user-batch-etl-cli/actions/workflows/tests.yml)
+**Stack:** Python · SQL · PostgreSQL · Parquet · SQLite · Docker Compose · pytest  
+**Links:** [Repository](https://github.com/bvffer/project-1-user-batch-etl-cli) · [Tests](https://github.com/bvffer/project-1-user-batch-etl-cli/actions/workflows/tests.yml)
 
 ### Automated Weather Data Pipeline
 
-**Overview:** Daily Airflow pipeline that extracts and analyzes weather data to produce a seven-day forecast.
+Runs a daily, four-task Airflow pipeline that collects weather data and produces a seven-day forecast. Failed API extraction gets one retry after five minutes; labelled sample data is opt-in.
 
-**Highlights:** Four modular tasks, one five-minute retry for failed API extraction, and opt-in labelled sample data.
-
-**Stack:** <img src="https://cdn.simpleicons.org/python" width="20" alt="Python"> <img src="https://cdn.simpleicons.org/apacheairflow" width="20" alt="Apache Airflow"> <img src="https://cdn.simpleicons.org/docker" width="20" alt="Docker Compose"> <img src="https://cdn.simpleicons.org/pytest" width="20" alt="pytest">
-
-**Links:** [Repository](https://github.com/bvffer/Automated-Weather-Data-Pipeline-with-Apache-Airflow) · [GitHub Actions tests](https://github.com/bvffer/Automated-Weather-Data-Pipeline-with-Apache-Airflow/actions/workflows/tests.yml)
+**Stack:** Python · Apache Airflow · Docker Compose · pytest  
+**Links:** [Repository](https://github.com/bvffer/Automated-Weather-Data-Pipeline-with-Apache-Airflow) · [Tests](https://github.com/bvffer/Automated-Weather-Data-Pipeline-with-Apache-Airflow/actions/workflows/tests.yml)
 
 ### CRM Customer Data ETL Pipeline
 
-**Overview:** Python ETL pipeline that validates CRM CSV tables and loads clean records into PostgreSQL.
+Validates CRM CSV tables and loads clean records into PostgreSQL. Led architecture and ETL coordination on a five-person team; checks keys and business fields and routes invalid rows for review.
 
-**Highlights:** Project lead for architecture and ETL coordination on a five-person team; validates keys and business fields and routes invalid rows for review.
-
-**Stack:** <img src="https://cdn.simpleicons.org/python" width="20" alt="Python"> SQL <img src="https://cdn.simpleicons.org/postgresql" width="20" alt="PostgreSQL"> <img src="https://cdn.simpleicons.org/pytest" width="20" alt="pytest">
-
+**Stack:** Python · SQL · PostgreSQL · pytest  
 **Links:** [Team repository](https://github.com/ItcProjects-R4/CAI4_AIS5_S11_P2)
 
-## Applied AI / ML
+## Applied ML
 
 ### Used Car Price Estimator
 
-**Overview:** Multi-country used-car price modeling workflow built from data covering 13 markets.
+Cleans 30 datasets from 13 countries into one table, compares 22 models, and powers an interactive India-only model demo.
 
-**Highlights:** The 13-country track combines text-derived vehicle-name features with structured vehicle and listing attributes; a separate India-only model powers the interactive demo.
-
-**Stack:** <img src="https://cdn.simpleicons.org/python" width="20" alt="Python"> <img src="https://cdn.simpleicons.org/pandas" width="20" alt="pandas"> <img src="https://cdn.simpleicons.org/scikitlearn" width="20" alt="scikit-learn"> LightGBM
-
-**Links:** [Repository](https://github.com/bvffer/used-car-price-estimator) · [GitHub Actions tests](https://github.com/bvffer/used-car-price-estimator/actions/workflows/tests.yml) · [Live demo](https://huggingface.co/spaces/bvffer/used-car-price-estimator) · [Model card and results](https://huggingface.co/bvffer/used-car-price-estimator)
+**Stack:** Python · pandas · scikit-learn · LightGBM  
+**Links:** [Repository](https://github.com/bvffer/used-car-price-estimator) · [Tests](https://github.com/bvffer/used-car-price-estimator/actions/workflows/tests.yml) · [Live demo](https://huggingface.co/spaces/bvffer/used-car-price-estimator) · [Model card and results](https://huggingface.co/bvffer/used-car-price-estimator)
 
 ## Skills
 
-### Data engineering
-
-<img src="https://cdn.simpleicons.org/python" width="20" alt="Python"> <img src="https://cdn.simpleicons.org/pandas" width="20" alt="pandas"> <img src="https://cdn.simpleicons.org/postgresql" width="20" alt="PostgreSQL"> <img src="https://cdn.simpleicons.org/sqlite" width="20" alt="SQLite"> <img src="https://cdn.simpleicons.org/apacheparquet" width="20" alt="Apache Parquet"> SQL
-
-Batch ETL, data validation, relational modeling (primary/foreign keys), staging and upserts, idempotent processing, and reconciliation.
-
-### Orchestration and quality
-
-<img src="https://cdn.simpleicons.org/apacheairflow" width="20" alt="Apache Airflow"> <img src="https://cdn.simpleicons.org/docker" width="20" alt="Docker"> <img src="https://cdn.simpleicons.org/linux" width="20" alt="Linux"> <img src="https://cdn.simpleicons.org/git" width="20" alt="Git"> <img src="https://cdn.simpleicons.org/githubactions" width="20" alt="GitHub Actions"> <img src="https://cdn.simpleicons.org/pytest" width="20" alt="pytest">
-
-### Applied ML
-
-<img src="https://cdn.simpleicons.org/scikitlearn" width="20" alt="scikit-learn"> LightGBM
-
-TF-IDF text features and regression.
-
-**Coursework / learning:** Apache Spark and Azure Data Factory (not yet used in the featured projects).
+- **Data engineering:** Python, SQL, PostgreSQL, SQLite, Parquet, pandas; batch ETL, data validation, relational modeling, staging, upserts, idempotency, and reconciliation.
+- **Orchestration and quality:** Apache Airflow, Docker, pytest, GitHub Actions, Git, and Linux.
+- **Applied ML:** scikit-learn, LightGBM, TF-IDF features, and regression.
+- **Coursework:** Apache Spark and Azure Data Factory.
 
 ## Experience
 
